@@ -1,4 +1,12 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-11-29T10:11:00.000Z,29 November 2026 - 10:11 AM,14.04,120.31,108,2.3,029km N 45° E of Lubang (Occidental Mindoro),029,N 45° E,Lubang (Occidental Mindoro)
+2026-11-29T09:30:00.000Z,29 November 2026 - 09:30 AM,02.34,126.64,032,4.9,365km S 22° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),365,S 22° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
+2026-11-29T09:04:00.000Z,29 November 2026 - 09:04 AM,02.76,126.69,120,3.7,326km S 26° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),326,S 26° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
+2026-11-29T08:51:00.000Z,29 November 2026 - 08:51 AM,17.12,121.47,010,1.7,007km S 70° E of Paracelis (Mountain Province),007,S 70° E,Paracelis (Mountain Province)
+2026-11-29T08:42:00.000Z,29 November 2026 - 08:42 AM,05.50,125.51,023,1.6,005km N 54° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),005,N 54° E,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
+2026-11-29T07:23:00.000Z,29 November 2026 - 07:23 AM,09.66,126.12,027,2.6,014km S 15° W of General Luna (Surigao Del Norte),014,S 15° W,General Luna (Surigao Del Norte)
+2026-11-29T06:57:00.000Z,29 November 2026 - 06:57 AM,06.68,123.36,032,1.9,078km N 80° W of Kalamansig (Sultan Kudarat),078,N 80° W,Kalamansig (Sultan Kudarat)
+2026-11-29T06:34:00.000Z,29 November 2026 - 06:34 AM,05.46,125.30,032,2.9,014km N 69° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),014,N 69° W,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-11-29T05:22:00.000Z,29 November 2026 - 05:22 AM,06.44,125.51,031,1.7,012km N 76° W of Malita (Davao Occidental),012,N 76° W,Malita (Davao Occidental)
 2026-11-29T05:14:00.000Z,29 November 2026 - 05:14 AM,02.85,126.97,023,3.7,332km S 31° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),332,S 31° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-11-29T05:12:00.000Z,29 November 2026 - 05:12 AM,02.51,126.40,032,3.9,339km S 19° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),339,S 19° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
