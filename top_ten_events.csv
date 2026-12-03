@@ -1,4 +1,6 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-03T04:07:00.000Z,03 December 2026 - 04:07 AM,01.97,126.91,31,5.4,415km S 23° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),415,S 23° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-02T23:59:00.000Z,02 December 2026 - 11:59 PM,02.45,126.37,20,5.1,345km S 18° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),345,S 18° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-11-29T12:54:00.000Z,29 November 2026 - 12:54 PM,02.50,126.56,33,4.9,346km S 21° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),346,S 21° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-11-29T09:30:00.000Z,29 November 2026 - 09:30 AM,02.34,126.64,32,4.9,365km S 22° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),365,S 22° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-11-29T05:03:00.000Z,29 November 2026 - 05:03 AM,02.33,126.90,52,4.8,378km S 26° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),378,S 26° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
@@ -7,5 +9,3 @@ datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distan
 2026-11-30T08:51:00.000Z,30 November 2026 - 08:51 AM,07.80,126.68,21,4.0,025km N 88° E of Cateel (Davao Oriental),025,N 88° E,Cateel (Davao Oriental)
 2026-11-28T09:36:00.000Z,28 November 2026 - 09:36 AM,02.29,125.98,52,4.0,351km S 10° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),351,S 10° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-11-30T03:36:00.000Z,30 November 2026 - 03:36 AM,05.57,125.91,65,3.9,048km S 37° E of Jose Abad Santos (Davao Occidental),048,S 37° E,Jose Abad Santos (Davao Occidental)
-2026-11-29T05:12:00.000Z,29 November 2026 - 05:12 AM,02.51,126.40,32,3.9,339km S 19° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),339,S 19° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
-2026-11-25T23:02:00.000Z,25 November 2026 - 11:02 PM,13.67,120.52,94,3.9,022km S 33° W of Calatagan (Batangas),022,S 33° W,Calatagan (Batangas)
