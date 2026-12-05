@@ -1,4 +1,17 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-05T08:12:00.000Z,05 December 2026 - 08:12 AM,10.54,122.27,032,1.9,012km S 16° E of Miagao (Iloilo),012,S 16° E,Miagao (Iloilo)
+2026-12-05T08:01:00.000Z,05 December 2026 - 08:01 AM,17.36,121.45,016,2.5,013km S 10° W of City Of Tabuk (Kalinga),013,S 10° W,City Of Tabuk (Kalinga)
+2026-12-05T06:16:00.000Z,05 December 2026 - 06:16 AM,13.04,124.42,071,2.0,025km East of Prieto Diaz (Sorsogon),025,East of Prieto,(Sorsogon)
+2026-12-05T05:41:00.000Z,05 December 2026 - 05:41 AM,05.54,125.45,032,1.4,008km N 16° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),008,N 16° W,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-05T05:39:00.000Z,05 December 2026 - 05:39 AM,05.51,125.40,042,1.9,009km N 62° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),009,N 62° W,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-05T05:05:00.000Z,05 December 2026 - 05:05 AM,08.54,126.81,013,2.9,056km N 70° E of Hinatuan (Surigao Del Sur),056,N 70° E,Hinatuan (Surigao Del Sur)
+2026-12-05T05:05:00.000Z,05 December 2026 - 05:05 AM,17.09,120.51,093,2.6,006km N 81° E of Santa Cruz (Ilocos Sur),006,N 81° E,Santa Cruz (Ilocos Sur)
+2026-12-05T05:03:00.000Z,05 December 2026 - 05:03 AM,08.62,127.09,002,3.2,087km N 71° E of Hinatuan (Surigao Del Sur),087,N 71° E,Hinatuan (Surigao Del Sur)
+2026-12-05T04:56:00.000Z,05 December 2026 - 04:56 AM,13.79,120.68,091,1.6,007km S 50° E of Calatagan (Batangas),007,S 50° E,Calatagan (Batangas)
+2026-12-05T03:46:00.000Z,05 December 2026 - 03:46 AM,15.01,122.02,013,1.7,019km N 16° E of Burdeos (Quezon),019,N 16° E,Burdeos (Quezon)
+2026-12-05T03:27:00.000Z,05 December 2026 - 03:27 AM,08.53,126.58,016,2.8,032km N 56° E of Hinatuan (Surigao Del Sur),032,N 56° E,Hinatuan (Surigao Del Sur)
+2026-12-05T02:53:00.000Z,05 December 2026 - 02:53 AM,06.86,125.68,024,4.2,024km S 20° E of City Of Davao,024,S 20° E,City Of Davao
+2026-12-05T02:20:00.000Z,05 December 2026 - 02:20 AM,05.50,125.42,032,1.7,007km N 61° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),007,N 61° W,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
 2026-12-05T01:48:00.000Z,05 December 2026 - 01:48 AM,12.97,120.63,034,2.6,016km S 37° W of Santa Cruz (Occidental Mindoro),016,S 37° W,Santa Cruz (Occidental Mindoro)
 2026-12-05T01:27:00.000Z,05 December 2026 - 01:27 AM,11.37,124.66,037,1.6,008km N 10° E of Capoocan (Leyte),008,N 10° E,Capoocan (Leyte)
 2026-12-05T00:58:00.000Z,05 December 2026 - 12:58 AM,11.52,124.41,005,3.1,005km S 10° E of Naval (Biliran),005,S 10° E,Naval (Biliran)
