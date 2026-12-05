@@ -1,2 +1,7 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-05T17:03:00.000Z,05 December 2026 - 05:03 PM,06.15,126.17,041,4.0,052km S 84° E of Don Marcelino (Davao Occidental),052,S 84° E,Don Marcelino (Davao Occidental)
+2026-12-06T02:23:00.000Z,06 December 2026 - 02:23 AM,10.71,125.03,003,2.5,005km S 26° E of Abuyog (Leyte),005,S 26° E,Abuyog (Leyte)
+2026-12-06T02:22:00.000Z,06 December 2026 - 02:22 AM,05.53,125.22,021,2.3,026km N 60° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),026,N 60° W,Balut Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-06T02:16:00.000Z,06 December 2026 - 02:16 AM,18.10,120.81,030,2.3,001km S 60° E of Carasi (Ilocos Norte),001,S 60° E,Carasi (Ilocos Norte)
+2026-12-06T02:10:00.000Z,06 December 2026 - 02:10 AM,16.90,121.36,029,2.0,010km S 23° E of Aguinaldo (Ifugao),010,S 23° E,Aguinaldo (Ifugao)
+2026-12-06T01:58:00.000Z,06 December 2026 - 01:58 AM,05.60,125.37,034,3.5,018km N 38° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),018,N 38° W,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-06T01:40:00.000Z,06 December 2026 - 01:40 AM,08.41,124.98,015,2.5,010km N 01° W of Sumilao (Bukidnon),010,N 01° W,Sumilao (Bukidnon)
