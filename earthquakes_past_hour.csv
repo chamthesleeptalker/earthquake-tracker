@@ -1,2 +1,4 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-13T08:13:00.000Z,13 December 2026 - 08:13 AM,17.04,122.52,019,2.2,010km S 75° E of Palanan (Isabela),010,S 75° E,Palanan (Isabela)
+2026-12-13T21:45:00.000Z,13 December 2026 - 09:45 PM,14.23,122.69,004,1.8,006km S 03° E of Jose Panganiban (Camarines Norte),006,S 03° E,Jose Panganiban (Camarines Norte)
+2026-12-13T21:07:00.000Z,13 December 2026 - 09:07 PM,16.68,120.22,010,1.9,013km N 55° W of City Of San Fernando (La Union),013,N 55° W,City Of San Fernando (La Union)
+2026-12-13T20:56:00.000Z,13 December 2026 - 08:56 PM,17.29,120.31,022,2.5,015km S 74° W of San Esteban (Ilocos Sur),015,S 74° W,San Esteban (Ilocos Sur)
