@@ -1,2 +1,4 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-15T06:47:00.000Z,15 December 2026 - 06:47 AM,12.55,123.47,006,2.5,009km N 64° E of Aroroy (Masbate),009,N 64° E,Aroroy (Masbate)
+2026-12-16T00:34:00.000Z,16 December 2026 - 12:34 AM,05.17,125.40,001,3.9,027km S 06° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),027,S 06° W,Balut Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-16T00:19:00.000Z,16 December 2026 - 12:19 AM,10.74,126.18,028,2.8,050km S 89° E of Homonhon Island (Guiuan) (Eastern Samar),050,S 89° E,Homonhon Island (Guiuan) (Eastern Samar)
+2026-12-15T23:58:00.000Z,15 December 2026 - 11:58 PM,05.80,126.00,098,3.9,041km S 73° E of Jose Abad Santos (Davao Occidental),041,S 73° E,Jose Abad Santos (Davao Occidental)
