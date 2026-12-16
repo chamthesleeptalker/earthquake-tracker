@@ -1,6 +1,7 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
 2026-12-12T19:20:00.000Z,12 December 2026 - 07:20 PM,02.39,126.43,39,5.4,352km S 19° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),352,S 19° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-12-12T17:27:00.000Z,12 December 2026 - 05:27 PM,05.50,125.60,192,5.1,015km N 77° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),015,N 77° E,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-16T19:51:00.000Z,16 December 2026 - 07:51 PM,08.92,126.70,10,4.9,043km N 89° E of Cagwait (Surigao Del Sur),043,N 89° E,Cagwait (Surigao Del Sur)
 2026-12-15T21:11:00.000Z,15 December 2026 - 09:11 PM,05.57,125.26,1,4.7,026km N 46° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),026,N 46° W,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-12-12T00:24:00.000Z,12 December 2026 - 12:24 AM,04.37,125.73,49,4.6,120km S 17° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),120,S 17° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-12-14T06:03:00.000Z,14 December 2026 - 06:03 AM,13.17,124.31,76,4.5,019km N 44° E of Prieto Diaz (Sorsogon),019,N 44° E,Prieto Diaz (Sorsogon)
@@ -8,4 +9,3 @@ datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distan
 2026-12-13T00:33:00.000Z,13 December 2026 - 12:33 AM,06.76,120.83,34,4.1,057km N 28° E of Pangutaran (Sulu),057,N 28° E,Pangutaran (Sulu)
 2026-12-15T21:01:00.000Z,15 December 2026 - 09:01 PM,05.75,125.25,1,4.0,009km S 32° E of Glan (Sarangani),009,S 32° E,Glan (Sarangani)
 2026-12-12T09:20:00.000Z,12 December 2026 - 09:20 AM,02.70,126.74,33,4.0,334km S 26° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),334,S 26° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
-2026-12-16T04:02:00.000Z,16 December 2026 - 04:02 AM,05.93,125.81,163,3.9,019km N 84° E of Jose Abad Santos (Davao Occidental),019,N 84° E,Jose Abad Santos (Davao Occidental)
