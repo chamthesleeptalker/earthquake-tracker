@@ -1,13 +1,16 @@
 import requests
 from bs4 import BeautifulSoup
 import csv
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import os
+import re
 import pandas as pd
-from datetime import timedelta
 
 URL = "https://earthquake.phivolcs.dost.gov.ph/"
+USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+PH_TZ = timezone(timedelta(hours=8))
 EARTHQUAKE_CSV_FILE = "earthquakes.csv"
+EARTHQUAKE_HISTORICAL_CSV_FILE = "earthquake_historical.csv"
 EARTHQUAKE_PAST_HOUR_CSV_FILE = "earthquakes_past_hour.csv"
 EARTHQUAKE_TODAY_CSV_FILE = "earthquakes_today.csv"
 EARTHQUAKE_PAST_7_DAYS_CSV_FILE = "earthquakes_past_7_days.csv"
@@ -30,30 +33,31 @@ COLUMN_MAP = {
 def fetch_html():
     resp = requests.get(
         URL,
-        verify=False, 
+        headers={"User-Agent": USER_AGENT},
         timeout=10)
     resp.raise_for_status()
     return resp.text
 
 def parse_location(location_str):
-    
-    full_string = location_str.split(" ")
-    
-    if location_str:
-        distance = full_string[0].split("km")[0]
-        bearing = f"{full_string[1]} {full_string[2]} {full_string[3]}"
-        ref_location = " ".join(full_string[5:])
-        return distance, bearing.encode("latin1").decode("utf-8"), ref_location
-    else:
-        return None, None, location_str.encode("latin1").decode("utf-8")
-    
+    location_str = " ".join(location_str.split())
+    match = re.match(r"^(\d+)\s*km\s+(.+?)\s+of\s+(.+)$", location_str)
+    if not match:
+        return None, None, location_str or None
+    distance, bearing, ref_location = match.groups()
+    return distance, bearing, ref_location
+
 def parse_table(html):
     
     soup = BeautifulSoup(html,"html.parser")
-    tables = soup.find_all("table")
-    if len(tables) < 3:
-        raise Exception("Expected at least 3 tables, found less.")
-    table = tables[2]
+    table = None
+    for candidate in soup.find_all("table"):
+        first_row = candidate.find("tr")
+        texts = [th.get_text(" ", strip=True) for th in first_row.find_all("th")] if first_row else []
+        if "Date - Time (Philippine Time)" in texts and "Location" in texts:
+            table = candidate
+            break
+    if table is None:
+        raise Exception("Could not find earthquake table with expected headers.")
     tbody = table.find("tbody")
     rows = tbody.find_all("tr")
 
@@ -96,30 +100,22 @@ def parse_table(html):
             dt_utc = dt_ph
             record["datetime_iso"] = dt_utc.strftime("%Y-%m-%dT%H:%M:%S.000Z")
         except Exception:
-            print("Skipping row with invalid datetime: {dt_ph_str}")
+            print(f"Skipping row with invalid datetime: {dt_ph_str}")
             continue
-       
-        loc_str = record.get("location", "")
-        
-        dist, bearing, ref = parse_location(loc_str)
-        
-        record["distance_km"] = dist
-        record["bearing"] = bearing
-        record["reference_location"] = ref
+
         record["location"] = record["location"].encode("latin1").strip().decode('utf-8', errors='ignore')
+        loc_str = record["location"]
+
+        dist, bearing, ref = parse_location(loc_str)
+
+        record["distance_km"] = dist or ""
+        record["bearing"] = bearing or ""
+        record["reference_location"] = ref or ""
         full_record = {key: record.get(key, "") for key in final_headers}
         records.append(full_record)
       
     return final_headers, records
 
-def load_existing_timestamps():
-    print(f'load_existing_timestamps_def')
-    if not os.path.exists(EARTHQUAKE_CSV_FILE):
-        return set()
-    with open(EARTHQUAKE_CSV_FILE, "r", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        return {row["datetime_iso"] for row in reader}
-    
 def generate_summary_stats(past_hour, today, past_24h, past_7d):
     """ Generates summary statistics from segmented earthquake data.
     Each parameter is a DataFrame corresponding to a time segment."""
@@ -283,17 +279,19 @@ def segment_earthquake_data(data):
     # Convert to datetime
     df["datetime_iso"] = pd.to_datetime(df["datetime_iso"], utc=True)
 
-    # Use the most recent timestamp as the reference point
-    latest_time = df["datetime_iso"].max()
-    current_date = latest_time.date()
+    # datetime_iso holds Philippine wall-clock time with a Z suffix; "now" must use the same basis.
+    now_ph = pd.Timestamp(datetime.now(PH_TZ).replace(tzinfo=None), tz="UTC")
+    # A timestamp slightly ahead of the clock must not fall outside every window.
+    reference_time = max(now_ph, df["datetime_iso"].max())
+    current_date = reference_time.date()
 
-    print(f"Reference timestamp: {latest_time} (UTC)")
+    print(f"Reference timestamp: {reference_time} (datetime_iso basis)")
 
     # Segment Data 
-    past_hour = df[df["datetime_iso"] >= latest_time - timedelta(hours=1)]
+    past_hour = df[df["datetime_iso"] >= reference_time - timedelta(hours=1)]
     today = df[df["datetime_iso"].dt.date == current_date]
-    past_24h = df[df["datetime_iso"] >= latest_time - timedelta(hours=24)]
-    past_7d = df[df["datetime_iso"] >= latest_time - timedelta(days=7)]
+    past_24h = df[df["datetime_iso"] >= reference_time - timedelta(hours=24)]
+    past_7d = df[df["datetime_iso"] >= reference_time - timedelta(days=7)]
 
     # Format datetime_iso
     def format_datetime_column(df_segment):
@@ -328,32 +326,37 @@ def segment_earthquake_data(data):
     print("\nSegmentation complete.")
 
 
+def event_key(record):
+    return (record["datetime_iso"], record["latitude_(n)"], record["longitude_(e)"])
+
+def write_csv(filename, fieldnames, rows):
+    with open(filename, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
 def save_new_records(headers, records):
     print(f'save_new_records_def')
- 
-    existing = load_existing_timestamps()
-    new_records = [r for r in records if r["datetime_iso"] not in existing]
-    if not new_records:
-        print("No new records to save.")
-        return
 
-    existing_rows=[]
-    with open(EARTHQUAKE_CSV_FILE, "r", newline="", encoding="utf-8") as f:
-        reader = list(csv.DictReader(f))
-        existing_rows = reader
+    with open(EARTHQUAKE_HISTORICAL_CSV_FILE, "r", newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        if reader.fieldnames != headers:
+            raise ValueError(f"Scraped headers {headers} do not match {EARTHQUAKE_HISTORICAL_CSV_FILE}: {reader.fieldnames}")
+        existing_rows = list(reader)
 
-    # Combine: new records first, then old ones
-    all_rows = new_records + existing_rows
-    
-    # Create segments: Segment all the rows into temporal categories
+    # Fresh rows go first so a re-scraped event replaces its previous version.
+    fresh_keys = {event_key(r) for r in records}
+    all_rows = records + [r for r in existing_rows if event_key(r) not in fresh_keys]
+
     segment_earthquake_data(all_rows)
 
-    # Write: Create the main earthquake csv
-    with open(EARTHQUAKE_CSV_FILE, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=headers)
-        writer.writeheader()
-        writer.writerows(all_rows)
-    print(f"Saved {len(new_records)} new records.")
+    write_csv(EARTHQUAKE_HISTORICAL_CSV_FILE, headers, all_rows)
+
+    # datetime_iso holds Philippine wall-clock time (mislabeled Z), so the month is taken in PH time.
+    current_month = datetime.now(PH_TZ).strftime("%Y-%m")
+    monthly_rows = [r for r in all_rows if r["datetime_iso"][:7] == current_month]
+    write_csv(EARTHQUAKE_CSV_FILE, headers, monthly_rows)
+    print(f"Saved {len(records)} scraped, {len(all_rows)} historical, {len(monthly_rows)} for {current_month}.")
 
 def run():
     html = fetch_html()

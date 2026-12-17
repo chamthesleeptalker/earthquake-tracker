@@ -4,33 +4,40 @@ on:
     schedule:
         - cron: '*/30 * * * *' # Every 30 minutes
     workflow_dispatch:
+
+permissions:
+    contents: write
+
+concurrency:
+    group: scrape-phivolcs
+    cancel-in-progress: false
+
 jobs:
     run:
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v3
+            - uses: actions/checkout@v4
 
             - name: Set up Python
-              uses: actions/setup-python@v4
+              uses: actions/setup-python@v5
               with:
                 python-version: '3.10'
-                
-            - name: Install dependencies
-              run: |
-                pip install -r requirements.txt
-                python scrape_phivolcs.py
 
-            - name: Commit updated CSV
-              env:
-                GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            - name: Install dependencies
+              run: pip install -r requirements.txt
+
+            - name: Run scraper
+              run: python scrape_phivolcs.py
+
+            - name: Commit and push updated CSVs
               run: |
                 git config user.name "GitHub Action"
                 git config user.email "action@github.com"
-                git add *.csv || echo "No CSV files to add"
-                git commit -m "Update earthquake data" || echo "No changes to commit"
-            
-            - name: Push changes
-              uses: ad-m/github-push-action@master
-              with:
-                github_token: ${{ secrets.GITHUB_TOKEN }}
-                branch: ${{ github.ref }}
+                git add '*.csv'
+                if git diff --cached --quiet; then
+                  echo "No changes to commit"
+                  exit 0
+                fi
+                git commit -m "Update earthquake data"
+                git pull --rebase origin "${GITHUB_REF_NAME}"
+                git push origin "HEAD:${GITHUB_REF_NAME}"

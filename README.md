@@ -4,14 +4,16 @@ A simple Python tool to scrape and track earthquake data for the Philippines fro
 ## 🧭 Overview  
 This project provides the following functionality:  
 - Connects to the PHIVOLCS website / RSS or data feed and scrapes recent earthquake events.  
-- Stores the events (in this repo there’s a sample `earthquakes.csv` file).  
+- Stores the full archive of events in `earthquake_historical.csv` and a current-month view in `earthquakes.csv`.  
 - Provides a `scrape_phivolcs.py` script to automate retrieval of new events.  
 - Has a `requirements.txt` listing dependencies needed.
 - Current dash is using Flourish. View it here https://public.flourish.studio/visualisation/25593812
 
 ## 📂 Repository Structure  
 - `scrape_phivolcs.py` – main Python script to fetch new earthquake data.  
-- `earthquakes.csv` – sample CSV file containing previously scraped events.  
+- `earthquake_historical.csv` – full list of every event ever scraped; new events are added here and old events are kept (a revised event updates its existing row).  
+- `earthquakes.csv` – events for the current Philippine month only, rebuilt from the historical file on each run.  
+- `earthquakes_past_hour.csv`, `earthquakes_today.csv`, `earthquakes_past_24_hours.csv`, `earthquakes_past_7_days.csv`, `top_ten_events.csv`, `top_ten_locations.csv`, `earthquake_summary_stats.csv`, `earthquake_temporal_stats.csv` – derived views regenerated from the full historical list on each run.  
 - `requirements.txt` – list of Python dependencies for the project.  
 - `.github/workflows/` – GitHub Actions workflow(s) for automation (if applicable).  
 
@@ -38,7 +40,7 @@ This project provides the following functionality:
    This will fetch recent quake events and update or produce a CSV file.
 
 ## 🧮 Usage  
-- After execution, open `earthquakes.csv` to view earthquake events with their attributes (e.g., date/time, magnitude, location, depth).  
+- After execution, `earthquake_historical.csv` is the complete list of events and `earthquakes.csv` holds only the current Philippine month. Both carry the same columns (e.g., date/time, magnitude, location, depth).  
 - You can incorporate this CSV into further analysis, dashboards, or alerts.  
 - If you wish, schedule the script to run at regular intervals (e.g., hourly/daily) so you have continuous updates.
 
