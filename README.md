@@ -7,7 +7,25 @@ This project provides the following functionality:
 - Stores the full archive of events in `earthquake_historical.csv` and a current-month view in `earthquakes.csv`.  
 - Provides a `scrape_phivolcs.py` script to automate retrieval of new events.  
 - Has a `requirements.txt` listing dependencies needed.
-- Current dash is using Flourish. View it here https://public.flourish.studio/visualisation/25593812
+- Current dash is using Flourish — see [Flourish Dashboard](#-flourish-dashboard).
+
+## 📊 Flourish Dashboard
+The CSV datasets in this repository feed a Flourish container that embeds several visualisations ("viz-ception").
+
+**Container:** https://public.flourish.studio/visualisation/25593812/?full
+
+| Visualisation | Link | Dataset |
+|---|---|---|
+| Container | https://public.flourish.studio/visualisation/25593812/?full | — |
+| Past Hour Map | https://public.flourish.studio/visualisation/25605400/ | `earthquakes_past_hour.csv` |
+| Today Map | https://public.flourish.studio/visualisation/25605691/ | `earthquakes_today.csv` |
+| Past 24 Hours Map | https://public.flourish.studio/visualisation/25605748/ | `earthquakes_past_24_hours.csv` |
+| Past 7 Days Map | https://public.flourish.studio/visualisation/25605767/ | `earthquakes_past_7_days.csv` |
+| This Month Map | https://public.flourish.studio/visualisation/25597023/ | `earthquakes.csv` |
+| Summary dash | https://public.flourish.studio/visualisation/25605906/ | embeds the three views below |
+| ↳ Overview (7 days) | https://public.flourish.studio/visualisation/25626096/ | `earthquake_summary_stats.csv` |
+| ↳ Seismic events | https://public.flourish.studio/visualisation/25626883/ | `earthquake_temporal_stats.csv` |
+| ↳ Depth Distribution (7 days) | https://public.flourish.studio/visualisation/25635071/ | `earthquakes_past_7_days.csv` |
 
 ## 📂 Repository Structure  
 - `scrape_phivolcs.py` – main Python script to fetch new earthquake data.  
