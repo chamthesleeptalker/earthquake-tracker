@@ -34,6 +34,8 @@ def fetch_html():
     resp = requests.get(
         URL,
         headers={"User-Agent": USER_AGENT},
+        # shortcut: PHIVOLCS serves an incomplete cert chain that GitHub runners reject; re-enable verification when it validates there.
+        verify=False,
         timeout=10)
     resp.raise_for_status()
     return resp.text
