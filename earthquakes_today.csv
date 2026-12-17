@@ -1,4 +1,12 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-17T14:33:00.000Z,17 December 2026 - 02:33 PM,13.87,120.60,111,1.6,005km N 40° W of Calatagan (Batangas),005,N 40° W,Calatagan (Batangas)
+2026-12-17T12:20:00.000Z,17 December 2026 - 12:20 PM,14.98,119.75,002,2.5,035km S 76° W of San Felipe (Zambales),035,S 76° W,San Felipe (Zambales)
+2026-12-17T12:18:00.000Z,17 December 2026 - 12:18 PM,15.64,119.85,021,1.7,008km N 83° W of Candelaria (Zambales),008,N 83° W,Candelaria (Zambales)
+2026-12-17T12:08:00.000Z,17 December 2026 - 12:08 PM,15.39,119.54,032,1.8,040km S 82° W of Palauig (Zambales),040,S 82° W,Palauig (Zambales)
+2026-12-17T11:49:00.000Z,17 December 2026 - 11:49 AM,09.16,121.70,036,1.9,072km S 50° E of Cagayancillo (Palawan),072,S 50° E,Cagayancillo (Palawan)
+2026-12-17T11:41:00.000Z,17 December 2026 - 11:41 AM,05.60,125.35,019,2.8,019km S 12° E of Glan (Sarangani),019,S 12° E,Glan (Sarangani)
+2026-12-17T11:34:00.000Z,17 December 2026 - 11:34 AM,09.23,125.84,027,1.5,014km S 77° W of Madrid (Surigao Del Sur),014,S 77° W,Madrid (Surigao Del Sur)
+2026-12-17T11:00:00.000Z,17 December 2026 - 11:00 AM,05.91,126.02,136,2.3,042km East of Jose Abad Santos (Davao Occidental),042,East,Jose Abad Santos (Davao Occidental)
 2026-12-17T09:44:00.000Z,17 December 2026 - 09:44 AM,05.72,126.96,015,2.6,143km S 44° E of Governor Generoso (Davao Oriental),143,S 44° E,Governor Generoso (Davao Oriental)
 2026-12-17T09:19:00.000Z,17 December 2026 - 09:19 AM,15.34,119.92,039,1.4,006km N 76° W of Iba (Zambales),006,N 76° W,Iba (Zambales)
 2026-12-17T06:02:00.000Z,17 December 2026 - 06:02 AM,17.26,119.91,009,3.6,057km S 86° W of Santiago (Ilocos Sur),057,S 86° W,Santiago (Ilocos Sur)
