@@ -1,4 +1,8 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-18T09:42:00.000Z,18 December 2026 - 09:42 AM,13.71,120.57,078,1.8,015km S 25° W of Calatagan (Batangas),015,S 25° W,Calatagan (Batangas)
+2026-12-18T08:32:00.000Z,18 December 2026 - 08:32 AM,18.05,121.68,016,1.5,004km S 76° E of Gattaran (Cagayan),004,S 76° E,Gattaran (Cagayan)
+2026-12-18T08:15:00.000Z,18 December 2026 - 08:15 AM,05.40,125.00,019,2.9,046km S 88° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),046,S 88° W,Balut Island (Municipality Of Sarangani) (Davao Occidental)
+2026-12-18T06:48:00.000Z,18 December 2026 - 06:48 AM,18.57,121.03,035,1.4,004km N 83° E of Santa Praxedes (Cagayan),004,N 83° E,Santa Praxedes (Cagayan)
 2026-12-18T05:43:00.000Z,18 December 2026 - 05:43 AM,11.30,124.60,002,2.9,005km N 87° W of Capoocan (Leyte),005,N 87° W,Capoocan (Leyte)
 2026-12-18T05:36:00.000Z,18 December 2026 - 05:36 AM,08.40,125.85,019,2.0,009km S 51° E of Talacogon (Agusan Del Sur),009,S 51° E,Talacogon (Agusan Del Sur)
 2026-12-18T05:35:00.000Z,18 December 2026 - 05:35 AM,08.75,126.29,007,1.9,005km S 05° W of Marihatag (Surigao Del Sur),005,S 05° W,Marihatag (Surigao Del Sur)
