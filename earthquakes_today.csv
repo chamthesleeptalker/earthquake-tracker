@@ -1,4 +1,10 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-19T09:49:00.000Z,19 December 2026 - 09:49 AM,05.67,124.27,029,1.7,050km S 30° W of Maitum (Sarangani),050,S 30° W,Maitum (Sarangani)
+2026-12-19T09:19:00.000Z,19 December 2026 - 09:19 AM,05.58,125.14,024,1.5,027km S 15° W of Glan (Sarangani),027,S 15° W,Glan (Sarangani)
+2026-12-19T08:44:00.000Z,19 December 2026 - 08:44 AM,16.32,121.71,020,1.6,004km S 49° E of Maddela (Quirino),004,S 49° E,Maddela (Quirino)
+2026-12-19T08:38:00.000Z,19 December 2026 - 08:38 AM,12.23,125.36,025,1.5,004km S 18° W of Arteche (Eastern Samar),004,S 18° W,Arteche (Eastern Samar)
+2026-12-19T08:16:00.000Z,19 December 2026 - 08:16 AM,19.07,121.67,018,2.0,027km N 48° W of Camiguin Island (Calayan) (Cagayan),027,N 48° W,Camiguin Island (Calayan) (Cagayan)
+2026-12-19T07:50:00.000Z,19 December 2026 - 07:50 AM,11.12,123.94,006,2.6,003km S 78° W of Medellin (Cebu),003,S 78° W,Medellin (Cebu)
 2026-12-19T06:03:00.000Z,19 December 2026 - 06:03 AM,05.15,126.27,025,2.5,096km S 68° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),096,S 68° E,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
 2026-12-19T05:42:00.000Z,19 December 2026 - 05:42 AM,05.29,125.33,033,1.5,017km S 38° W of Balut Island (Municipality Of Sarangani) (Davao Occidental),017,S 38° W,Balut Island (Municipality Of Sarangani) (Davao Occidental)
 2026-12-19T05:15:00.000Z,19 December 2026 - 05:15 AM,04.51,126.15,013,2.6,128km S 39° E of Balut Island (Municipality Of Sarangani) (Davao Occidental),128,S 39° E,Balut Island (Municipality Of Sarangani) (Davao Occidental)
