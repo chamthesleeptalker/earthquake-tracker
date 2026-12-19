@@ -1,4 +1,9 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-19T15:19:00.000Z,19 December 2026 - 03:19 PM,09.86,124.06,023,2.1,006km S 87° E of Catigbian (Bohol),006,S 87° E,Catigbian (Bohol)
+2026-12-19T14:35:00.000Z,19 December 2026 - 02:35 PM,18.18,120.66,023,1.6,004km N 35° E of Sarrat (Ilocos Norte),004,N 35° E,Sarrat (Ilocos Norte)
+2026-12-19T13:23:00.000Z,19 December 2026 - 01:23 PM,15.52,120.11,069,1.7,016km S 85° E of Masinloc (Zambales),016,S 85° E,Masinloc (Zambales)
+2026-12-19T10:06:00.000Z,19 December 2026 - 10:06 AM,11.26,125.26,070,2.2,014km N 19° W of Lawaan (Eastern Samar),014,N 19° W,Lawaan (Eastern Samar)
+2026-12-19T10:04:00.000Z,19 December 2026 - 10:04 AM,15.53,121.58,007,1.9,022km S 17° E of San Luis (Aurora),022,S 17° E,San Luis (Aurora)
 2026-12-19T09:49:00.000Z,19 December 2026 - 09:49 AM,05.67,124.27,029,1.7,050km S 30° W of Maitum (Sarangani),050,S 30° W,Maitum (Sarangani)
 2026-12-19T09:19:00.000Z,19 December 2026 - 09:19 AM,05.58,125.14,024,1.5,027km S 15° W of Glan (Sarangani),027,S 15° W,Glan (Sarangani)
 2026-12-19T08:44:00.000Z,19 December 2026 - 08:44 AM,16.32,121.71,020,1.6,004km S 49° E of Maddela (Quirino),004,S 49° E,Maddela (Quirino)
