@@ -1,3 +1,7 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-21T02:41:00.000Z,21 December 2026 - 02:41 AM,14.27,124.79,033,2.1,065km N 56° E of Bagamanoc (Catanduanes),065,N 56° E,Bagamanoc (Catanduanes)
+2026-12-21T02:35:00.000Z,21 December 2026 - 02:35 AM,10.33,125.15,002,2.0,006km N 11° E of Saint Bernard (Southern Leyte),006,N 11° E,Saint Bernard (Southern Leyte)
+2026-12-21T01:02:00.000Z,21 December 2026 - 01:02 AM,09.92,122.20,021,2.0,030km N 57° W of City Of Sipalay (Negros Occidental),030,N 57° W,City Of Sipalay (Negros Occidental)
+2026-12-21T00:49:00.000Z,21 December 2026 - 12:49 AM,12.81,121.43,030,1.7,006km S 29° W of Bansud (Oriental Mindoro),006,S 29° W,Bansud (Oriental Mindoro)
 2026-12-21T00:14:00.000Z,21 December 2026 - 12:14 AM,09.56,125.85,032,1.7,013km S 82° E of Claver (Surigao Del Norte),013,S 82° E,Claver (Surigao Del Norte)
 2026-12-21T00:14:00.000Z,21 December 2026 - 12:14 AM,12.79,124.47,026,1.8,017km N 44° E of Biri (Northern Samar),017,N 44° E,Biri (Northern Samar)
