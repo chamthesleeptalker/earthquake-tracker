@@ -1,1 +1,9 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-23T01:05:00.000Z,23 December 2026 - 01:05 AM,10.42,123.20,008,2.2,004km N 24° W of City Of Canlaon (Negros Oriental),004,N 24° W,City Of Canlaon (Negros Oriental)
+2026-12-23T01:03:00.000Z,23 December 2026 - 01:03 AM,10.40,123.11,003,2.2,012km N 84° W of City Of Canlaon (Negros Oriental),012,N 84° W,City Of Canlaon (Negros Oriental)
+2026-12-23T01:00:00.000Z,23 December 2026 - 01:00 AM,10.53,123.00,010,1.5,010km S 26° W of Murcia (Negros Occidental),010,S 26° W,Murcia (Negros Occidental)
+2026-12-23T00:51:00.000Z,23 December 2026 - 12:51 AM,10.34,123.21,012,1.9,005km S 14° W of City Of Canlaon (Negros Oriental),005,S 14° W,City Of Canlaon (Negros Oriental)
+2026-12-23T00:49:00.000Z,23 December 2026 - 12:49 AM,10.43,123.17,008,2.1,007km N 49° W of City Of Canlaon (Negros Oriental),007,N 49° W,City Of Canlaon (Negros Oriental)
+2026-12-23T00:40:00.000Z,23 December 2026 - 12:40 AM,10.42,123.10,007,2.8,013km N 73° W of City Of Canlaon (Negros Oriental),013,N 73° W,City Of Canlaon (Negros Oriental)
+2026-12-23T00:32:00.000Z,23 December 2026 - 12:32 AM,10.40,123.19,006,1.8,004km N 62° W of City Of Canlaon (Negros Oriental),004,N 62° W,City Of Canlaon (Negros Oriental)
+2026-12-23T00:25:00.000Z,23 December 2026 - 12:25 AM,09.65,126.16,031,1.4,015km S 01° W of General Luna (Surigao Del Norte),015,S 01° W,General Luna (Surigao Del Norte)
