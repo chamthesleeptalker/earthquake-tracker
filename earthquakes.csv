@@ -1,4 +1,13 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-23T10:01:00.000Z,23 December 2026 - 10:01 AM,10.48,122.97,004,1.8,008km N 42° E of City Of La Carlota (Negros Occidental),008,N 42° E,City Of La Carlota (Negros Occidental)
+2026-12-23T09:17:00.000Z,23 December 2026 - 09:17 AM,18.81,120.75,002,2.0,027km N 06° W of Pagudpud (Ilocos Norte),027,N 06° W,Pagudpud (Ilocos Norte)
+2026-12-23T09:10:00.000Z,23 December 2026 - 09:10 AM,15.98,121.94,018,1.6,018km S 05° W of Dinalungan (Aurora),018,S 05° W,Dinalungan (Aurora)
+2026-12-23T08:39:00.000Z,23 December 2026 - 08:39 AM,10.28,123.20,012,2.2,011km S 07° W of City Of Canlaon (Negros Oriental),011,S 07° W,City Of Canlaon (Negros Oriental)
+2026-12-23T08:33:00.000Z,23 December 2026 - 08:33 AM,17.58,122.48,024,2.2,034km N 50° E of Maconacon (Isabela),034,N 50° E,Maconacon (Isabela)
+2026-12-23T08:26:00.000Z,23 December 2026 - 08:26 AM,10.44,123.26,007,1.7,007km N 38° E of City Of Canlaon (Negros Oriental),007,N 38° E,City Of Canlaon (Negros Oriental)
+2026-12-23T08:16:00.000Z,23 December 2026 - 08:16 AM,10.43,123.22,003,1.8,004km North  of City Of Canlaon (Negros Oriental),004,North,City Of Canlaon (Negros Oriental)
+2026-12-23T06:25:00.000Z,23 December 2026 - 06:25 AM,10.42,123.21,007,2.1,004km N 12° W of City Of Canlaon (Negros Oriental),004,N 12° W,City Of Canlaon (Negros Oriental)
+2026-12-23T06:14:00.000Z,23 December 2026 - 06:14 AM,10.44,123.25,003,1.7,006km N 32° E of City Of Canlaon (Negros Oriental),006,N 32° E,City Of Canlaon (Negros Oriental)
 2026-12-23T06:03:00.000Z,23 December 2026 - 06:03 AM,10.40,123.11,008,2.0,012km N 84° W of City Of Canlaon (Negros Oriental),012,N 84° W,City Of Canlaon (Negros Oriental)
 2026-12-23T05:26:00.000Z,23 December 2026 - 05:26 AM,10.55,122.98,005,2.2,009km S 51° W of Murcia (Negros Occidental),009,S 51° W,Murcia (Negros Occidental)
 2026-12-23T05:20:00.000Z,23 December 2026 - 05:20 AM,09.78,126.68,033,2.0,057km S 90° E of General Luna (Surigao Del Norte),057,S 90° E,General Luna (Surigao Del Norte)
