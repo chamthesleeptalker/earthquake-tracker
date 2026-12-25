@@ -1,7 +1,2 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-25T05:53:00.000Z,25 December 2026 - 05:53 AM,16.34,121.14,025,2.1,006km S 34° E of Bambang (Nueva Vizcaya),006,S 34° E,Bambang (Nueva Vizcaya)
-2026-12-25T05:50:00.000Z,25 December 2026 - 05:50 AM,16.06,120.09,076,2.6,001km S 40° W of Sual (Pangasinan),001,S 40° W,Sual (Pangasinan)
-2026-12-25T05:36:00.000Z,25 December 2026 - 05:36 AM,09.53,126.45,025,2.0,040km N 46° E of Cortes (Surigao Del Sur),040,N 46° E,Cortes (Surigao Del Sur)
-2026-12-25T05:21:00.000Z,25 December 2026 - 05:21 AM,16.45,122.09,031,1.6,014km N 61° W of Dilasag (Aurora),014,N 61° W,Dilasag (Aurora)
-2026-12-25T05:20:00.000Z,25 December 2026 - 05:20 AM,11.25,125.51,052,3.3,003km N 86° W of General Macarthur (Eastern Samar),003,N 86° W,General Macarthur (Eastern Samar)
-2026-12-25T05:17:00.000Z,25 December 2026 - 05:17 AM,14.76,119.94,037,1.6,026km S 37° W of San Antonio (Zambales),026,S 37° W,San Antonio (Zambales)
+2026-12-25T09:44:00.000Z,25 December 2026 - 09:44 AM,13.83,120.50,094,2.3,014km S 87° W of Calatagan (Batangas),014,S 87° W,Calatagan (Batangas)
