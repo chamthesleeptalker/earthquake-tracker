@@ -1,3 +1,5 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-25T17:28:00.000Z,25 December 2026 - 05:28 PM,10.28,122.29,011,1.9,038km S 45° W of Nueva Valencia (Guimaras),038,S 45° W,Nueva Valencia (Guimaras)
-2026-12-25T16:55:00.000Z,25 December 2026 - 04:55 PM,10.40,123.17,004,2.6,006km N 74° W of City Of Canlaon (Negros Oriental),006,N 74° W,City Of Canlaon (Negros Oriental)
+2026-12-26T00:43:00.000Z,26 December 2026 - 12:43 AM,08.79,126.52,030,1.6,024km S 87° E of Marihatag (Surigao Del Sur),024,S 87° E,Marihatag (Surigao Del Sur)
+2026-12-26T00:34:00.000Z,26 December 2026 - 12:34 AM,06.62,124.77,032,1.6,003km S 29° W of Mangudadatu (Maguindanao Del Sur),003,S 29° W,Mangudadatu (Maguindanao Del Sur)
+2026-12-26T00:17:00.000Z,26 December 2026 - 12:17 AM,10.57,123.06,031,2.0,004km S 28° E of Murcia (Negros Occidental),004,S 28° E,Murcia (Negros Occidental)
+2026-12-26T00:07:00.000Z,26 December 2026 - 12:07 AM,05.76,125.28,028,2.7,010km S 51° E of Glan (Sarangani),010,S 51° E,Glan (Sarangani)
