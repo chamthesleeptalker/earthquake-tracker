@@ -1,4 +1,8 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
+2026-12-27T07:01:00.000Z,27 December 2026 - 07:01 AM,13.23,119.92,040,2.7,063km S 70° W of Paluan (Occidental Mindoro),063,S 70° W,Paluan (Occidental Mindoro)
+2026-12-27T04:23:00.000Z,27 December 2026 - 04:23 AM,13.43,124.03,033,2.1,020km S 22° W of San Andres (Catanduanes),020,S 22° W,San Andres (Catanduanes)
+2026-12-27T04:16:00.000Z,27 December 2026 - 04:16 AM,10.94,121.91,033,2.1,010km N 70° W of Patnongon (Antique),010,N 70° W,Patnongon (Antique)
+2026-12-27T03:56:00.000Z,27 December 2026 - 03:56 AM,12.89,120.37,025,1.8,043km S 61° W of Santa Cruz (Occidental Mindoro),043,S 61° W,Santa Cruz (Occidental Mindoro)
 2026-12-27T03:06:00.000Z,27 December 2026 - 03:06 AM,13.83,120.32,048,2.0,014km N 30° E of Looc (Occidental Mindoro),014,N 30° E,Looc (Occidental Mindoro)
 2026-12-27T02:45:00.000Z,27 December 2026 - 02:45 AM,10.42,123.19,007,1.4,005km N 40° W of City Of Canlaon (Negros Oriental),005,N 40° W,City Of Canlaon (Negros Oriental)
 2026-12-27T02:00:00.000Z,27 December 2026 - 02:00 AM,15.80,119.44,017,2.8,050km S 86° W of Infanta (Pangasinan),050,S 86° W,Infanta (Pangasinan)
