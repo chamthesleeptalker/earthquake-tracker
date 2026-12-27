@@ -1,3 +1,5 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-28T00:02:00.000Z,28 December 2026 - 12:02 AM,10.02,126.07,037,1.4,000km S 71° W of Burgos (Surigao Del Norte),000,S 71° W,Burgos (Surigao Del Norte)
-2026-12-28T00:00:00.000Z,28 December 2026 - 12:00 AM,18.48,120.77,032,1.6,006km S 08° E of Bangui (Ilocos Norte),006,S 08° E,Bangui (Ilocos Norte)
+2026-12-28T05:05:00.000Z,28 December 2026 - 05:05 AM,12.10,123.97,010,4.1,007km S 44° E of Palanas (Masbate),007,S 44° E,Palanas (Masbate)
+2026-12-28T05:00:00.000Z,28 December 2026 - 05:00 AM,10.60,123.10,034,1.7,006km S 81° E of Murcia (Negros Occidental),006,S 81° E,Murcia (Negros Occidental)
+2026-12-28T04:51:00.000Z,28 December 2026 - 04:51 AM,10.39,123.12,006,2.7,011km N 86° W of City Of Canlaon (Negros Oriental),011,N 86° W,City Of Canlaon (Negros Oriental)
+2026-12-28T04:32:00.000Z,28 December 2026 - 04:32 AM,09.21,122.28,015,1.9,045km S 60° W of Basay (Negros Oriental),045,S 60° W,Basay (Negros Oriental)
