@@ -1,4 +1,5 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2026-12-27T10:33:00.000Z,27 December 2026 - 10:33 AM,13.23,119.95,023,1.5,059km S 70° W of Paluan (Occidental Mindoro),059,S 70° W,Paluan (Occidental Mindoro)
-2026-12-27T10:30:00.000Z,27 December 2026 - 10:30 AM,05.37,126.35,010,5.5,097km S 83° E of Sarangani Island (Municipality Of Sarangani) (Davao Occidental),097,S 83° E,Sarangani Island (Municipality Of Sarangani) (Davao Occidental)
-2026-12-27T10:00:00.000Z,27 December 2026 - 10:00 AM,09.81,126.12,028,1.9,005km N 56° W of General Luna (Surigao Del Norte),005,N 56° W,General Luna (Surigao Del Norte)
+2026-12-27T17:39:00.000Z,27 December 2026 - 05:39 PM,12.27,123.85,011,2.8,008km N 07° W of Dimasalang (Masbate),008,N 07° W,Dimasalang (Masbate)
+2026-12-27T17:26:00.000Z,27 December 2026 - 05:26 PM,10.44,126.02,007,1.8,047km S 44° E of Homonhon Island (Guiuan) (Eastern Samar),047,S 44° E,Homonhon Island (Guiuan) (Eastern Samar)
+2026-12-27T17:17:00.000Z,27 December 2026 - 05:17 PM,13.89,120.45,096,1.9,021km N 73° W of Calatagan (Batangas),021,N 73° W,Calatagan (Batangas)
+2026-12-27T16:59:00.000Z,27 December 2026 - 04:59 PM,05.79,124.19,072,2.4,046km S 48° W of Maitum (Sarangani),046,S 48° W,Maitum (Sarangani)
