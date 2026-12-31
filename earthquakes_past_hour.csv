@@ -1,2 +1,3 @@
 datetime_iso,datetime_ph,latitude_(n),longitude_(e),depth_km,mag,location,distance_km,bearing,reference_location
-2027-01-01T00:03:00.000Z,01 January 2027 - 12:03 AM,08.90,122.69,016,2.4,042km S 65° W of Siaton (Negros Oriental),042,S 65° W,Siaton (Negros Oriental)
+2027-01-01T06:10:00.000Z,01 January 2027 - 06:10 AM,15.58,120.03,059,1.6,009km N 57° E of Masinloc (Zambales),009,N 57° E,Masinloc (Zambales)
+2027-01-01T06:05:00.000Z,01 January 2027 - 06:05 AM,12.87,123.05,008,2.1,021km S 81° W of Claveria (Masbate),021,S 81° W,Claveria (Masbate)
